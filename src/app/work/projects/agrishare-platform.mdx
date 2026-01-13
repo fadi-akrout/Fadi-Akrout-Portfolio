@@ -1,0 +1,58 @@
+---
+title: "AgriShare Platform — Collaborative Services for Agriculture"
+publishedAt: "2024-06-01"
+summary: "Collaborative web platform to manage and share agricultural services with decoupled frontend/backend architecture."
+images:
+  - "/images/projects/agrishare-platform/cover-01.jpg"
+  - "/images/projects/agrishare-platform/flow-01.jpg"
+  - "/images/projects/agrishare-platform/dashboard-01.jpg"
+team:
+  - name: "Fadi Akrout"
+    role: "Full-Stack Engineer"
+    avatar: "/images/profile.jpg"
+    linkedIn: "https://www.linkedin.com/in/fadi-akrout/"
+tag: "Web Platform"
+---
+
+## Overview
+
+AgriShare is a collaborative web platform that streamlines how agricultural services are managed and shared among stakeholders. It provides robust data management, clear workflows, and an efficient user experience for service providers and beneficiaries.
+
+## Problem
+
+Agricultural service management often relies on fragmented tools and manual coordination, which leads to data duplication, limited visibility, and operational inefficiencies.
+
+## Solution
+
+- Centralized platform for listing, requesting, and tracking agricultural services.
+- Decoupled architecture with a Java REST API backend and a Laravel frontend.
+- Responsive UI built with Blade views and route management for seamless navigation.
+- Data validation, dependency management, and unit tests to ensure quality and reliability.
+
+## Architecture
+
+<Grid columns="2" gap="16" s={{ columns: 1 }}>
+  <Column>
+    <Heading as="h4">Backend (Java)</Heading>
+    <Text>Java service exposing REST APIs for business processes and centralized data management.</Text>
+    <Text>Domain-driven modules with clear boundaries for services, requests, and users.</Text>
+  </Column>
+  <Column>
+    <Heading as="h4">Frontend (Laravel)</Heading>
+    <Text>Laravel application consuming REST APIs with Blade templates and route-based navigation.</Text>
+    <Text>Responsive interfaces focused on usability and accessibility.</Text>
+  </Column>
+</Grid>
+
+## Stack
+
+- Backend: Java, REST APIs
+- Frontend: Laravel, Blade
+- DevOps: Git, CI-ready structure
+- Quality: Validation, unit tests
+
+## Results
+
+- Improved service discovery and management for agricultural stakeholders.
+- Cleaner separation of concerns enabling scalability and maintainability.
+- Faster iteration cycle thanks to decoupled frontend/backend and robust validation.

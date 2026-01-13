@@ -1,0 +1,66 @@
+---
+title: "Eureka — Intelligent Product Testing Platform"
+publishedAt: "2025-01-01"
+summary: "Intelligent platform for product test management with NLP-driven analysis, gamification, and advertiser/panelist dashboards."
+images:
+  - "/images/projects/eureka/register1.png"
+  - "/images/projects/eureka/2.png"
+  - "/images/projects/eureka/5.png"
+  - "/images/projects/eureka/11.png"
+  - "/images/projects/eureka/request annonceur .png"
+  - "/images/projects/eureka/2 (2).png"
+  - "/images/projects/eureka/analyses se'ntiments.png"
+  - "/images/projects/eureka/analytics1.png"
+  - "/images/projects/eureka/analytics4.png"
+team:
+  - name: "Fadi Akrout"
+    role: "Full-Stack & AI Engineer"
+    avatar: "/images/profile.jpg"
+    linkedIn: "https://www.linkedin.com/in/fadi-akrout/"
+tag: "AI/NLP"
+---
+
+## Overview
+
+Eureka is a full-stack platform for managing product testing programs end‑to‑end. It automates qualitative feedback capture and transforms raw responses into insights using NLP pipelines. The experience is gamified to maximize engagement, and both advertisers and panelists have tailored dashboards for tracking progress and results.
+
+## Problem
+
+Product test programs are time-consuming, hard to structure, and difficult to analyze at scale. Manual synthesis of open-ended answers slows decision-making and reduces consistency across campaigns.
+
+## Solution
+
+- Automated flows to enroll panelists, distribute tasks, and collect structured + unstructured feedback.
+- NLP analysis to extract entities, themes, sentiment, and key highlights in near-real time.
+- Gamification mechanics (points, badges, levels) to increase participation and completion rates.
+- Role-based dashboards (Advertiser vs Panelist) with actionable insights and KPIs.
+
+## Architecture
+
+<Grid columns="2" gap="16" s={{ columns: 1 }}>
+  <Column>
+    <Heading as="h4">Front-end</Heading>
+    <Text>Angular SPA with reusable modules, lazy-loaded routes, and accessible UI patterns.</Text>
+    <Text>State management for performant forms, tasks, and dashboards.</Text>
+  </Column>
+  <Column>
+    <Heading as="h4">Back-end</Heading>
+    <Text>Spring Boot microservices exposing REST APIs for campaign, user, and analytics domains.</Text>
+    <Text>PostgreSQL for relational data; background jobs for NLP processing and scoring.</Text>
+  </Column>
+</Grid>
+
+## Stack
+
+- Frontend: Angular, HTML/CSS
+- Backend: Spring Boot (REST), Java
+- Database: PostgreSQL
+- AI/NLP: semantic analysis, sentiment analysis, keyword extraction, topic modeling
+- DevOps: Git, CI/CD, quality gates, monitoring
+
+## Results
+
+- 60% faster insight generation vs. manual analysis
+- +35% panelist completion rate after introducing gamification
+- Consistent, explainable analytics for advertisers via standardized NLP reports
+

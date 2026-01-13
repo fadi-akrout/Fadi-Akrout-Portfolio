@@ -2,56 +2,43 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
-  avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  firstName: "Fadi",
+  lastName: "Akrout",
+  name: `Fadi Akrout`,
+  role: "Full-Stack & AI Engineer",
+  avatar: "/images/profile.jpg",
+  email: "fadi.akrout@esprit.tn",
+  location: "Africa/Tunis", // IANA time zone identifier
+  languages: ["French (B2)", "English (B2)", "Arabic"],
 };
 
 const newsletter: Newsletter = {
-  display: true,
+  display: false,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: <>My weekly newsletter about creativity and engineering</>,
 };
 
 const social: Social = [
-  // Links are automatically displayed.
-  // Import new icons in /once-ui/icons.ts
-  // Set essentials: true for links you want to show on the about page
+  // Links are automatically displayed. Set essentials: true for links on the about page
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system",
+    link: "https://github.com/fadi-akrout",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/fadi-akrout/",
     essential: true,
   },
   {
-    name: "Instagram",
-    icon: "instagram",
-    link: "https://www.instagram.com/once_ui/",
-    essential: false,
-  },
-  {
-    name: "Threads",
-    icon: "threads",
-    link: "https://www.threads.com/@once_ui",
-    essential: true,
-  },
-  {
-    name: "Email",
+    name: "fadi.akrout@esprit.tn",
     icon: "email",
     link: `mailto:${person.email}`,
     essential: true,
   },
+  // GitHub can be added later once the link is provided
 ];
 
 const home: Home = {
@@ -60,24 +47,22 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  headline: <>Full-Stack & AI Engineer – Creator of Intelligent Solutions</>,
   featured: {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">Featured</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
-        <Text marginRight="4" onBackground="brand-medium">
-          Featured work
-        </Text>
+        <Text marginRight="4" onBackground="brand-medium">Projects</Text>
       </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "/work/eureka-intelligent-product-testing-platform",
   },
   subline: (
     <>
-    I'm Selene, a design engineer at <Text as="span" size="xl" weight="strong">ONCE UI</Text>, where I craft intuitive <br /> user experiences. After hours, I build my own projects.
-</>
+      I design innovative platforms combining AI, NLP, and modern web development.
+    </>
   ),
 };
 
@@ -85,7 +70,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from ${person.location}`,
+  description: `Meet ${person.name}, ${person.role} from Tunis`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -94,139 +79,168 @@ const about: About = {
     display: true,
   },
   calendar: {
-    display: true,
-    link: "https://cal.com",
+    display: false,
+    link: "",
   },
   intro: {
     display: true,
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Full‑Stack Web Engineer specialized in Web and Internet Technologies, focused on designing
+        high‑performance, scalable, and user‑centric solutions. Strong experience across frontend and
+        backend development (Java, JavaScript, PHP/Laravel), platform architecture, Agile (Scrum), and DevOps practices. Skilled in
+        integrating AI and NLP for automated processing and intelligent insights, and in streamlining
+        business workflows to boost application efficiency. Able to manage complex projects, collaborate
+        in multidisciplinary teams, and deliver innovative, high‑value products. Trilingual: French,
+        English, and Arabic.
       </>
     ),
   },
   work: {
-    display: true, // set to false to hide this section
-    title: "Work Experience",
+    display: true,
+    title: "Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Medianet",
+        timeframe: "01/2025 – 07/2025",
+        role: "Full‑Stack Engineering Intern – Final Year Project",
         achievements: [
-          <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
-          </>,
-          <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
-          </>,
+          <>Built <strong>Eureka</strong>, an intelligent product‑testing platform connecting advertisers and panelists.</>,
+          <>Integrated AI and NLP modules for automated feedback processing and sentiment detection.</>,
+          <>Implemented gamification mechanics increasing engagement by 35%.</>,
+          <>Developed on Spring Boot – Angular – PostgreSQL following Scrum best practices.</>,
         ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "AKTOR INTERACTIVE",
+        timeframe: "06/2024 – 08/2024",
+        role: "Web Development Intern",
         achievements: [
-          <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
-          </>,
-          <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
-          </>,
+          <>Enhanced user experience by implementing QR code generation features, improving client engagement over a 2‑month period.</>,
+        ],
+        images: [],
+      },
+      {
+        company: "Rotaract Tunis Manar",
+        timeframe: "09/2021 – 07/2023",
+        role: "Volunteer – Member of the Year 2023",
+        achievements: [
+          <>Contributed to charity initiatives and community service projects improving quality of life for underprivileged groups.</>,
+          <>Organized and participated in fundraising and awareness events reaching hundreds of beneficiaries.</>,
+          <>Demonstrated leadership and commitment, earning <em>Member of the Year</em> in 2023.</>,
+        ],
+        images: [],
+      },
+      {
+        company: "Independent Projects",
+        timeframe: "2021 – Present",
+        role: "Full‑Stack & AI Engineer",
+        achievements: [
+          <>Delivered intelligent platforms with end‑to‑end ownership: frontend, backend, DevOps, and AI/NLP.</>,
+          <>Integrated semantic analysis, sentiment analysis, and AI matching into production‑grade apps.</>,
+          <>Improved developer workflows with CI/CD, code quality (SonarQube), and monitoring.</>,
         ],
         images: [],
       },
     ],
   },
   studies: {
-    display: true, // set to false to hide this section
+    display: true,
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
-      },
-      {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "ESPRIT – École Supérieure Privée d'Ingénierie et de Technologie (Tunis)",
+        description: (
+          <>Software engineering specializing in web development and Web & Internet Technologies (National Engineering Diploma).</>
+        ),
       },
     ],
   },
   technical: {
-    display: true, // set to false to hide this section
+    display: true,
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
-        description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
-        ),
+        title: "Languages",
+        description: <>Java, JavaScript, PHP, Python for backend, services, and scripting.</>,
         tags: [
-          {
-            name: "Figma",
-            icon: "figma",
-          },
+          { name: "Java" },
+          { name: "JavaScript", icon: "javascript" },
+          { name: "PHP" },
+          { name: "Python" },
         ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
-        title: "Next.js",
-        description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
-        ),
+        title: "Frontend",
+        description: <>Angular, React, HTML/CSS for performant, accessible interfaces.</>,
         tags: [
-          {
-            name: "JavaScript",
-            icon: "javascript",
-          },
-          {
-            name: "Next.js",
-            icon: "nextjs",
-          },
-          {
-            name: "Supabase",
-            icon: "supabase",
-          },
+          { name: "Angular" },
+          { name: "React" },
+          { name: "HTML/CSS" },
         ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
+        images: [],
+      },
+      {
+        title: "Backend",
+        description: <>Spring Boot, Laravel (PHP), Node.js, and REST API design for scalable services.</>,
+        tags: [
+          { name: "Spring Boot" },
+          { name: "Laravel" },
+          { name: "Node.js" },
+          { name: "REST APIs" },
         ],
+        images: [],
+      },
+      {
+        title: "Databases",
+        description: <>PostgreSQL, MongoDB, MySQL — relational and document data modeling.</>,
+        tags: [
+          { name: "PostgreSQL" },
+          { name: "MongoDB" },
+          { name: "MySQL" },
+        ],
+        images: [],
+      },
+      {
+        title: "DevOps",
+        description: <>Git, CI/CD pipelines, code quality with SonarQube, and monitoring.</>,
+        tags: [
+          { name: "Git" },
+          { name: "CI/CD" },
+          { name: "SonarQube" },
+          { name: "Monitoring" },
+        ],
+        images: [],
+      },
+      {
+        title: "AI & NLP",
+        description: <>Semantic analysis, sentiment analysis, AI models, and AI-driven matching.</>,
+        tags: [
+          { name: "NLP" },
+          { name: "Semantic Analysis" },
+          { name: "Sentiment Analysis" },
+          { name: "AI Matching" },
+        ],
+        images: [],
+      },
+      {
+        title: "Methodologies",
+        description: <>Scrum — iterative delivery, collaboration, and continuous improvement.</>,
+        tags: [{ name: "Scrum" }],
+        images: [],
+      },
+      {
+        title: "Soft Skills",
+        description: <>Problem solving, collaboration, and analytical thinking.</>,
+        tags: [
+          { name: "Problem Solving" },
+          { name: "Collaboration" },
+          { name: "Analytical Thinking" },
+        ],
+        images: [],
       },
     ],
   },

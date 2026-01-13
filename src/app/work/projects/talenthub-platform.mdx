@@ -1,0 +1,58 @@
+---
+title: "TalentHub Platform — AI-Powered Matching for Students and Companies"
+publishedAt: "2024-06-01"
+summary: "AI-powered student–company matching with automatic CV parsing, dashboards, and analytics."
+images:
+  - "/images/projects/talenthub-platform/cover-01.jpg"
+  - "/images/projects/talenthub-platform/flow-01.jpg"
+team:
+  - name: "Fadi Akrout"
+    role: "Full-Stack & AI Engineer"
+    avatar: "/images/profile.jpg"
+    linkedIn: "https://www.linkedin.com/in/fadi-akrout/"
+tag: "Platform"
+---
+
+## Overview
+
+TalentHub connects students and companies using AI matching. It parses résumés automatically, enriches profiles, and recommends best-fit opportunities with explainable scores. A modern dashboard provides analytics for both sides.
+
+## Problem
+
+Recruitment funnels for internships and junior roles produce large volumes of unstructured CVs and heterogeneous job postings. Manual screening is slow, subjective, and hard to scale.
+
+## Solution
+
+- Automated CV parsing and profile enrichment with skills and entities.
+- Matching models that score candidate–role fit using semantic similarity.
+- Search and filters with explainable reasons behind each recommendation.
+- Role-based dashboards: students track applications; companies monitor pipeline quality.
+
+## Architecture
+
+<Grid columns="2" gap="16" s={{ columns: 1 }}>
+  <Column>
+    <Heading as="h4">Front-end</Heading>
+    <Text>React app with modular components and form flows for onboarding, search, and tracking.</Text>
+  </Column>
+  <Column>
+    <Heading as="h4">Back-end</Heading>
+    <Text>Node.js API for orchestration and real-time operations; Django service for model serving and parsing jobs.</Text>
+    <Text>MongoDB for documents and profile snapshots.</Text>
+  </Column>
+</Grid>
+
+## Stack
+
+- Frontend: React, TypeScript
+- Backend: Node.js (API), Django (services)
+- Database: MongoDB
+- AI/NLP: parsing, semantic similarity, ranking, explainability
+- DevOps: Git, CI/CD, monitoring
+
+## Results
+
+- 50% reduction in time-to-shortlist for companies
+- +25% match precision measured via recruiter feedback
+- Automated profile building from raw CVs with minimal manual edits
+

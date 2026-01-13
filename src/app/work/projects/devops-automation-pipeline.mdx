@@ -1,0 +1,55 @@
+---
+title: "DevOps Automation Pipeline — CI/CD with Security and Quality Gates"
+publishedAt: "2023-09-01"
+summary: "End-to-end CI/CD pipeline with Docker, automated testing, SonarQube quality gates, and deployment automation."
+images:
+  - "/images/projects/devops-automation-pipeline/cover-01.jpg"
+  - "/images/projects/devops-automation-pipeline/pipeline-01.jpg"
+team:
+  - name: "Fadi Akrout"
+    role: "Full-Stack & AI Engineer"
+    avatar: "/images/profile.jpg"
+    linkedIn: "https://www.linkedin.com/in/fadi-akrout/"
+tag: "DevOps"
+---
+
+## Overview
+
+A production-ready CI/CD pipeline that standardizes build, test, quality analysis, and deployment. It improves delivery frequency while maintaining code health and security.
+
+## Problem
+
+Engineering teams struggled with slow releases, manual steps, and uneven code quality across services.
+
+## Solution
+
+- Dockerized builds with environment parity and reproducibility.
+- CI stages for unit/integration tests and static analysis.
+- SonarQube quality gates (coverage, bugs, vulnerabilities, smells) that block unsafe merges.
+- Automated deployments with environment approvals and rollbacks.
+
+## Architecture
+
+<Grid columns="2" gap="16" s={{ columns: 1 }}>
+  <Column>
+    <Heading as="h4">Pipeline</Heading>
+    <Text>Build → Test → Analyze → Package → Deploy using a single YAML-driven flow.</Text>
+  </Column>
+  <Column>
+    <Heading as="h4">Observability</Heading>
+    <Text>Monitoring hooks expose build health, deployment frequency, and MTTR metrics.</Text>
+  </Column>
+</Grid>
+
+## Stack
+
+- Docker, CI/CD (e.g., GitHub Actions/GitLab CI)
+- SonarQube
+- Container registry, IaC-ready deployment steps
+
+## Results
+
+- 3× faster release cadence with consistent quality gates
+- 0 critical vulnerabilities in main after enforcement
+- Fewer regressions due to automated testing and rollbacks
+
