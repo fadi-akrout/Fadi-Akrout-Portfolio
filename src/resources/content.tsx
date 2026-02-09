@@ -7,9 +7,9 @@ const person: Person = {
   name: `Fadi Akrout`,
   role: "Full-Stack & AI Engineer",
   avatar: "/images/profile.jpg",
-  email: "fadi.akrout@esprit.tn",
+  email: "fadi.akrout@outlook.com",
   location: "Africa/Tunis", // IANA time zone identifier
-  languages: ["French (B2)", "English (B2)", "Arabic"],
+  languages: ["French (B2)", "English (C1)", "Arabic"],
 };
 
 const newsletter: Newsletter = {
