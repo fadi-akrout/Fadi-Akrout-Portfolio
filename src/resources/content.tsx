@@ -47,7 +47,13 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Full-Stack & AI Engineer – Creator of Intelligent Solutions</>,
+  headline: (
+    <>
+      Full-Stack Web Developer
+      <br />
+      Creator of Intelligent Solutions
+    </>
+  ),
   featured: {
     display: true,
     title: (
@@ -61,7 +67,7 @@ const home: Home = {
   },
   subline: (
     <>
-      I design innovative platforms combining AI, NLP, and modern web development.
+      I Build innovative platforms combining AI, NLP, and modern web development.
     </>
   ),
 };
